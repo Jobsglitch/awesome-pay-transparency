@@ -1,3 +1,5 @@
+**This list is no longer updated** and the repository is archived. Live, searchable jobs read from employers' own hiring systems are at [jobsglitch.com](https://jobsglitch.com/jobs?utm_source=github&utm_medium=archived-list&utm_campaign=awesome-pay-transparency). New grad and entry-level US tech jobs: [Jobsglitch/new-grad-tech-jobs-usa](https://github.com/Jobsglitch/new-grad-tech-jobs-usa).
+
 # Awesome pay transparency
 
 Companies that put the pay in their job posts, with the ranges they post. Taken from employers' own career pages and rebuilt every day; closed roles drop off.
